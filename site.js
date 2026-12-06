@@ -9,7 +9,7 @@ const GAMES = [
     title: 'Gloam',
     page: 'gloam.html',
     img: 'GloamCapsule.jpg',
-    blurb: 'A co-op roguelite set in dark civil war era America. You and everything else in the land have been tainted rotten. Find redemption in vanquishing the embodiments of sin.',
+    blurb: 'Gloam is a co-op FPS roguelite set in a dark, monster-haunted Civil War-era America. Team up, trudge through ever-changing floors, and stack item synergies into devastating builds. Learn from each death, earn permanent upgrades, and rise again until the job is done.',
     steam: 'https://store.steampowered.com/app/4932360/Gloam/',
     badge: 'Free demo',
     press: 'press-gloam.html'
